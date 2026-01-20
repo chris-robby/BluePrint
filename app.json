@@ -1,0 +1,37 @@
+{
+  "expo": {
+    "name": "BluePrint",
+    "slug": "blueprint",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#0d2137"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.blueprint.app"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#0d2137"
+      },
+      "package": "com.blueprint.app"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png",
+      "bundler": "metro"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "5cfacb55-6a1b-48e2-bc43-05ae368dddbf"
+      }
+    },
+    "owner": "robbynocodes-organization"
+  }
+}
